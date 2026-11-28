@@ -1,0 +1,106 @@
+{
+ "not": "Hepsi archive.org'da CC0 (licenseurl). Açıklama satırı: 🎵 <eser> — <besteci/icracı> (CC0, Internet Archive). Aynı kayıt son 7 gönderide en fazla 1 kez.",
+ "raw_base": "https://raw.githubusercontent.com/Memreu/pentimento-media/claude/charming-curie-24os4w/muzik/",
+ "parcalar": [
+  {
+   "dosya": "lavta-rowallan-a-scots-tune-1620__CC0.mp3",
+   "eser": "A Scots Tune (Rowallan Lute Book, 1620)",
+   "besteci_icraci": "anonim / amatör lavtacı (archive.org yükleyicisi)",
+   "kaynak_url": "https://archive.org/details/AScotsTune-RowallenLuteBook1620_128",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "lavta",
+   "donem": "ortaçağ / rönesans"
+  },
+  {
+   "dosya": "lavta-morley-pavan__CC0.mp3",
+   "eser": "Morley's Pavan (kesit)",
+   "besteci_icraci": "Thomas Morley (1557–1602) / archive.org yükleyicisi",
+   "kaynak_url": "https://archive.org/details/MorleysPavanExcerpts",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "lavta",
+   "donem": "rönesans"
+  },
+  {
+   "dosya": "gitar-gibbs-fantasie__CC0.mp3",
+   "eser": "Fantasie",
+   "besteci_icraci": "Steve Gibbs (22 Diferencias)",
+   "kaynak_url": "https://archive.org/details/SteveGibbs-22Diferencias-AL070",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "gitar (vokal kontrol edilmedi)",
+   "donem": "rönesans"
+  },
+  {
+   "dosya": "gitar-gibbs-praeludium__CC0.mp3",
+   "eser": "Praeludium",
+   "besteci_icraci": "Steve Gibbs (22 Diferencias)",
+   "kaynak_url": "https://archive.org/details/SteveGibbs-22Diferencias-AL070",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "gitar (vokal kontrol edilmedi)",
+   "donem": "rönesans / barok"
+  },
+  {
+   "dosya": "gitar-gibbs-preludio__CC0.mp3",
+   "eser": "Preludio",
+   "besteci_icraci": "Steve Gibbs (22 Diferencias)",
+   "kaynak_url": "https://archive.org/details/SteveGibbs-22Diferencias-AL070",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "gitar (vokal kontrol edilmedi)",
+   "donem": "rönesans / barok"
+  },
+  {
+   "dosya": "barok-bach-goldberg-aria-ishizaka__CC0.mp3",
+   "eser": "Goldberg Varyasyonları BWV 988 — Aria",
+   "besteci_icraci": "J.S. Bach / Kimiko Ishizaka",
+   "kaynak_url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "piyano",
+   "donem": "barok"
+  },
+  {
+   "dosya": "barok-bach-goldberg-var13-ishizaka__CC0.mp3",
+   "eser": "Goldberg Varyasyonları BWV 988 — Var. 13",
+   "besteci_icraci": "J.S. Bach / Kimiko Ishizaka",
+   "kaynak_url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "piyano",
+   "donem": "barok"
+  },
+  {
+   "dosya": "barok-bach-goldberg-var25-ishizaka__CC0.mp3",
+   "eser": "Goldberg Varyasyonları BWV 988 — Var. 25",
+   "besteci_icraci": "J.S. Bach / Kimiko Ishizaka",
+   "kaynak_url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "piyano",
+   "donem": "barok"
+  },
+  {
+   "dosya": "romantik-chopin-nokturn-op32-1__CC0-musopen.mp3",
+   "eser": "Nokturn Op. 32 No. 1, Si majör",
+   "besteci_icraci": "F. Chopin / Musopen",
+   "kaynak_url": "https://archive.org/details/musopen-chopin",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "piyano",
+   "donem": "19. yy romantik"
+  },
+  {
+   "dosya": "romantik-chopin-nokturn-b108-do-minor__CC0-musopen.mp3",
+   "eser": "Nokturn B. 108, do minör",
+   "besteci_icraci": "F. Chopin / Musopen",
+   "kaynak_url": "https://archive.org/details/musopen-chopin",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "calgi": "piyano",
+   "donem": "19. yy romantik"
+  }
+ ]
+}
